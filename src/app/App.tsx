@@ -3,6 +3,7 @@ import { ThemeProvider } from '@/app/components/theme-provider';
 import Titlebar from '@/app/components/titlebar';
 import { useRendererListener } from '@/app/hooks';
 import { Dashboard } from '@/app/screens/dashboard';
+import { DefendedTerrainDashboard } from '@/app/screens/defended-terrain-dashboard';
 import { ToolsDashboard } from '@/app/screens/tools-dashboard';
 import { VMDashboard } from '@/app/screens/vm-dashboard';
 import { WebApplicationsDashboard } from '@/app/screens/web-applications-dashboard';
@@ -29,6 +30,7 @@ export default function App () {
               <Route path='/tools' element={<ToolsDashboard />} />
               <Route path='/vms' element={<VMDashboard />} />
               <Route path='/web-apps' element={<WebApplicationsDashboard />} />
+              <Route path='/defended-terrain' element={<DefendedTerrainDashboard />} />
               <Route path='*' element={<Navigate to='/' replace />} />
             </Routes>
           </main>

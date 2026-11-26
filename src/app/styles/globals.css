@@ -317,6 +317,20 @@
     box-shadow: 0 0 60px rgba(57, 103, 195, 0.25);
   }
 
+  /* Defended terrain — moving dashes along enabled service links */
+  @keyframes dtFlow {
+    to { stroke-dashoffset: -10; }
+  }
+
+  .dt-flow {
+    stroke-dasharray: 6 4;
+    animation: dtFlow 0.8s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dt-flow { animation: none; }
+  }
+
   /* Noise overlay */
   .noise-overlay {
     position: fixed;

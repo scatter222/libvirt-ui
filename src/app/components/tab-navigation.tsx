@@ -1,4 +1,4 @@
-import { Home, Terminal, Server, Globe2 } from 'lucide-react';
+import { Home, Terminal, Server, Globe2, ShieldHalf } from 'lucide-react';
 import { useLocation, useNavigate } from 'react-router-dom';
 
 interface TabItem {
@@ -15,7 +15,8 @@ export function TabNavigation () {
     { path: '/', label: 'Dashboard', icon: Home },
     { path: '/tools', label: 'Tools', icon: Terminal },
     { path: '/vms', label: 'VMs', icon: Server },
-    { path: '/web-apps', label: 'Web Apps', icon: Globe2 }
+    { path: '/web-apps', label: 'Web Apps', icon: Globe2 },
+    { path: '/defended-terrain', label: 'Defended Terrain', icon: ShieldHalf }
   ];
 
   return (
