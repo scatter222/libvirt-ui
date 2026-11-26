@@ -365,13 +365,15 @@ function RouterGlyph () {
 function CloudShape () {
   return (
     <svg
-      className='absolute inset-0 w-full h-full text-primary/60'
+      className='absolute inset-0 w-full h-full text-primary/60 overflow-visible'
       viewBox='0 0 200 100'
       preserveAspectRatio='none'
       aria-hidden
     >
       <path
-        d='M38 92 C14 94 4 74 18 62 C4 50 16 28 38 34 C40 12 72 4 88 20 C100 4 132 4 140 22 C160 10 190 24 182 46 C200 54 196 84 174 90 C166 100 140 98 132 92 C120 100 96 100 86 93 C74 100 50 100 38 92 Z'
+        // Symmetric outline whose centre bumps touch the exact top/bottom
+        // midpoints, so the vertical link lines join the cloud.
+        d='M100 0 C116 0 128 8 132 20 C150 8 178 16 176 40 C198 46 198 80 176 84 C170 98 140 100 128 92 C122 100 110 100 100 100 C90 100 78 100 72 92 C60 100 30 98 24 84 C2 80 2 46 24 40 C22 16 50 8 68 20 C72 8 84 0 100 0 Z'
         fill='rgb(57 103 195 / 0.08)'
         stroke='currentColor'
         strokeWidth='1.5'
